@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmodule>
+  <identAndStatusSection>
+    <dmAddress>
+      <dmIdent>
+        <dmCode modelIdentCode="RAILCAR" systemCode="52" subSystemCode="30" subSubSystemCode="0" assyCode="04" disassyCode="00" disassyCodeVariant="A" infoCode="400" infoCodeVariant="A" itemLocationCode="B"/>
+      </dmIdent>
+      <dmAddressItems>
+        <issueDate year="2026" month="04" day="28"/>
+        <dmTitle><techName>Passenger door control unit</techName><infoName>Fault isolation procedure</infoName></dmTitle>
+      </dmAddressItems>
+    </dmAddress>
+    <dmStatus issueType="new">
+      <security securityClassification="01"/>
+      <responsiblePartnerCompany enterpriseCode="RAILM"/>
+      <originator enterpriseCode="RAILM"/>
+      <applic><displayText><simplePara>Applies to regional EMU door system, left side doorway 2.</simplePara></displayText></applic>
+    </dmStatus>
+  </identAndStatusSection>
+  <content>
+    <procedure>
+      <title>Isolate door control fault D52-184</title>
+      <warning><para>Make sure the train is secured against movement before work is done at an open doorway.</para></warning>
+      <caution><para>Do not force the door leaves manually when the drive clutch is engaged.</para></caution>
+      <preliminaryRqmts><reqCondGroup><reqCond>The train is stopped and secured.</reqCond><reqCond>The affected doorway is isolated from passenger use.</reqCond><reqCond>The maintenance laptop is connected to the vehicle diagnostic network.</reqCond></reqCondGroup></preliminaryRqmts>
+      <faultIsolation><fault faultCode="D52-184"><para>Door close command active but closed-and-locked indication is not received within the permitted time.</para></fault></faultIsolation>
+      <mainProcedure><proceduralStep><para>Read the active fault list from the door control unit.</para></proceduralStep><proceduralStep><para>Check that fault D52-184 is active for doorway 2 left side.</para></proceduralStep><proceduralStep><para>Inspect the lower door guide rail for debris or mechanical obstruction.</para></proceduralStep><proceduralStep><para>Operate the door in maintenance mode and monitor motor current during the closing movement.</para></proceduralStep><proceduralStep><para>If motor current is above the limit, clean the guide rail and repeat the function test.</para></proceduralStep><proceduralStep><para>If motor current is normal, check the closed-and-locked switch alignment.</para></proceduralStep><proceduralStep><para>Adjust the switch bracket until the diagnostic input changes state at full lock position.</para></proceduralStep></mainProcedure>
+      <closeRqmts><reqCondGroup><reqCond>The door opens and closes correctly for five consecutive cycles.</reqCond><reqCond>No active D52-184 fault remains in the door control unit.</reqCond><reqCond>The doorway isolation label is removed.</reqCond></reqCondGroup></closeRqmts>
+    </procedure>
+  </content>
+</dmodule>

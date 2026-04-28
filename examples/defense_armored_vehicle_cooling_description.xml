@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dmodule>
+  <identAndStatusSection>
+    <dmAddress>
+      <dmIdent>
+        <dmCode modelIdentCode="ARVDEMO" systemCode="75" subSystemCode="20" subSubSystemCode="0" assyCode="01" disassyCode="00" disassyCodeVariant="A" infoCode="041" infoCodeVariant="A" itemLocationCode="A"/>
+      </dmIdent>
+      <dmAddressItems>
+        <issueDate year="2026" month="04" day="28"/>
+        <dmTitle><techName>Auxiliary cooling module</techName><infoName>Description of function</infoName></dmTitle>
+      </dmAddressItems>
+    </dmAddress>
+    <dmStatus issueType="changed">
+      <security securityClassification="01"/>
+      <responsiblePartnerCompany enterpriseCode="LANDS"/>
+      <originator enterpriseCode="LANDS"/>
+      <applic><displayText><simplePara>Applies to armored vehicle training demonstrator with hybrid auxiliary power pack.</simplePara></displayText></applic>
+    </dmStatus>
+  </identAndStatusSection>
+  <content>
+    <description>
+      <title>Auxiliary cooling module</title>
+      <warning><para>Do not open the electronics bay while the auxiliary cooling module is running. The fan can start automatically.</para></warning>
+      <caution><para>Do not block the cooling air outlet during functional checks. High bay temperature can cause automatic shutdown.</para></caution>
+      <levelledPara><title>Purpose</title><para>The auxiliary cooling module removes heat from the electronics bay when the main engine is stopped.</para></levelledPara>
+      <levelledPara><title>System layout</title><para>The module contains a brushless fan, a compact heat exchanger, a coolant pump and an electronic controller.</para><para>The controller receives bay temperature, coolant temperature and vehicle mode data from the platform data bus.</para></levelledPara>
+      <levelledPara><title>Normal operation</title><para>When the electronics bay temperature is above the control threshold, the controller starts the coolant pump and then increases fan speed in three stages.</para><para>If the vehicle enters silent watch mode, the controller limits fan speed and extends the cooling cycle to reduce acoustic signature.</para></levelledPara>
+      <levelledPara><title>Built-in test</title><para>The controller records low coolant flow, fan overspeed and temperature sensor disagreement as maintenance messages.</para></levelledPara>
+    </description>
+  </content>
+</dmodule>
