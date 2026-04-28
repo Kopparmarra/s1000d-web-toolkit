@@ -7,25 +7,65 @@
       </dmIdent>
       <dmAddressItems>
         <issueDate year="2026" month="04" day="28"/>
-        <dmTitle><techName>Auxiliary cooling module</techName><infoName>Description of function</infoName></dmTitle>
+        <dmTitle>
+          <techName>Auxiliary cooling module</techName>
+          <infoName>Description of function</infoName>
+        </dmTitle>
       </dmAddressItems>
     </dmAddress>
     <dmStatus issueType="changed">
       <security securityClassification="01"/>
       <responsiblePartnerCompany enterpriseCode="LANDS"/>
       <originator enterpriseCode="LANDS"/>
-      <applic><displayText><simplePara>Applies to armored vehicle training demonstrator with hybrid auxiliary power pack.</simplePara></displayText></applic>
+      <applic>
+        <displayText>
+          <simplePara>Applicable to the armored vehicle training demonstrator with the auxiliary power pack.</simplePara>
+        </displayText>
+      </applic>
     </dmStatus>
   </identAndStatusSection>
   <content>
     <description>
       <title>Auxiliary cooling module</title>
-      <warning><para>Do not open the electronics bay while the auxiliary cooling module is running. The fan can start automatically.</para></warning>
-      <caution><para>Do not block the cooling air outlet during functional checks. High bay temperature can cause automatic shutdown.</para></caution>
-      <levelledPara><title>Purpose</title><para>The auxiliary cooling module removes heat from the electronics bay when the main engine is stopped.</para></levelledPara>
-      <levelledPara><title>System layout</title><para>The module contains a brushless fan, a compact heat exchanger, a coolant pump and an electronic controller.</para><para>The controller receives bay temperature, coolant temperature and vehicle mode data from the platform data bus.</para></levelledPara>
-      <levelledPara><title>Normal operation</title><para>When the electronics bay temperature is above the control threshold, the controller starts the coolant pump and then increases fan speed in three stages.</para><para>If the vehicle enters silent watch mode, the controller limits fan speed and extends the cooling cycle to reduce acoustic signature.</para></levelledPara>
-      <levelledPara><title>Built-in test</title><para>The controller records low coolant flow, fan overspeed and temperature sensor disagreement as maintenance messages.</para></levelledPara>
+      <warning>
+        <para>Do not open the electronics bay while the cooling module operates. The fan can start automatically.</para>
+      </warning>
+      <caution>
+        <para>Do not block the cooling air outlet during a function test. High temperature can stop the system.</para>
+      </caution>
+      <levelledPara>
+        <title>Purpose</title>
+        <para>The auxiliary cooling module removes heat from the electronics bay.</para>
+        <para>The module operates when the main engine is stopped.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>System layout</title>
+        <para>The module has a fan, a heat exchanger, a coolant pump, and a controller.</para>
+        <para>The controller gets temperature data from the electronics bay.</para>
+        <para>The controller gets vehicle mode data from the platform data bus.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>Normal operation</title>
+        <para>The controller starts the coolant pump when the bay temperature is above the limit.</para>
+        <para>The controller then increases the fan speed in three stages.</para>
+        <para>In silent watch mode, the controller limits the fan speed.</para>
+        <para>This decreases noise from the vehicle.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>Function test overview</title>
+        <para>Connect the maintenance laptop to the vehicle data bus.</para>
+        <para>Start the cooling module test from the diagnostic menu.</para>
+        <para>Make sure that the fan starts in stage 1.</para>
+        <para>Make sure that the coolant pump starts after the fan starts.</para>
+        <para>Make sure that the bay temperature decreases during the test.</para>
+        <para>Stop the test from the diagnostic menu.</para>
+      </levelledPara>
+      <levelledPara>
+        <title>Built-in test</title>
+        <para>The controller records a message when coolant flow is low.</para>
+        <para>The controller records a message when fan speed is too high.</para>
+        <para>The controller records a message when the temperature sensors do not agree.</para>
+      </levelledPara>
     </description>
   </content>
 </dmodule>

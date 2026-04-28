@@ -7,24 +7,112 @@
       </dmIdent>
       <dmAddressItems>
         <issueDate year="2026" month="04" day="28"/>
-        <dmTitle><techName>Tactical radio transceiver</techName><infoName>Removal procedure</infoName></dmTitle>
+        <dmTitle>
+          <techName>Tactical radio transceiver</techName>
+          <infoName>Removal procedure</infoName>
+        </dmTitle>
       </dmAddressItems>
     </dmAddress>
-    <dmStatus issueType="new">
+    <dmStatus issueType="changed">
       <security securityClassification="02"/>
       <responsiblePartnerCompany enterpriseCode="DEFAC"/>
       <originator enterpriseCode="DEFAC"/>
-      <applic><displayText><simplePara>Applies to training UAV ground communication fit, block 2.</simplePara></displayText></applic>
+      <applic>
+        <displayText>
+          <simplePara>Applicable to the training UAV ground communication system, block 2.</simplePara>
+        </displayText>
+      </applic>
     </dmStatus>
   </identAndStatusSection>
   <content>
     <procedure>
-      <title>Remove tactical radio transceiver</title>
-      <warning><para>Electrical power must be isolated before the transceiver rack is opened.</para></warning>
-      <caution><para>Do not pull the RF connector by the cable. Damage to the shield termination can occur.</para></caution>
-      <preliminaryRqmts><reqCondGroup><reqCond>Ground power is disconnected.</reqCond><reqCond>The mission data cartridge is removed.</reqCond><reqCond>The equipment bay access panel is open.</reqCond></reqCondGroup></preliminaryRqmts>
-      <mainProcedure><proceduralStep><para>Put an ESD wrist strap on your wrist and connect it to the rack ground point.</para></proceduralStep><proceduralStep><para>Release the two quarter-turn fasteners on the transceiver retaining frame.</para></proceduralStep><proceduralStep><para>Disconnect the power connector J1 and install a protective cap.</para></proceduralStep><proceduralStep><para>Disconnect RF connectors J2 and J3. Install dust caps on all open RF ports.</para></proceduralStep><proceduralStep><para>Slide the transceiver forward until the guide pins are clear of the rack.</para></proceduralStep><proceduralStep><para>Put the transceiver in an approved ESD transit container.</para></proceduralStep></mainProcedure>
-      <closeRqmts><reqCondGroup><reqCond>The removed unit is tagged with aircraft, bay and serial number.</reqCond><reqCond>All open connectors are capped.</reqCond></reqCondGroup></closeRqmts>
+      <title>Remove the tactical radio transceiver</title>
+      <warning>
+        <para>Disconnect electrical power before you open the transceiver rack.</para>
+      </warning>
+      <warning>
+        <para>Do not transmit RF power when an antenna connector is disconnected.</para>
+      </warning>
+      <caution>
+        <para>Do not pull the RF connector by the cable. Damage to the cable shield can occur.</para>
+      </caution>
+      <caution>
+        <para>Use an ESD container for the transceiver. Static discharge can damage the unit.</para>
+      </caution>
+      <preliminaryRqmts>
+        <reqCondGroup>
+          <reqCond>Ground power is disconnected.</reqCond>
+          <reqCond>The RF transmit inhibit switch is set to INHIBIT.</reqCond>
+          <reqCond>The mission data cartridge is removed.</reqCond>
+          <reqCond>The access panel for the equipment bay is open.</reqCond>
+          <reqCond>An ESD wrist strap is available.</reqCond>
+          <reqCond>Protective caps are available for connectors J1, J2, and J3.</reqCond>
+        </reqCondGroup>
+      </preliminaryRqmts>
+      <mainProcedure>
+        <proceduralStep>
+          <para>Put on an ESD wrist strap.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Connect the ESD wrist strap to the rack ground point.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Make sure that the RF transmit inhibit switch is set to INHIBIT.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Release the two fasteners on the transceiver frame.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Pull the retaining frame forward to the service position.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Put an identification tag on power connector J1.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Disconnect power connector J1.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Install a protective cap on connector J1.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Put identification tags on RF connectors J2 and J3.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Disconnect RF connector J2.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Install a dust cap on RF connector J2.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Disconnect RF connector J3.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Install a dust cap on RF connector J3.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Support the transceiver with one hand.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Release the lower lock lever.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Move the transceiver forward until the guide pins are clear of the rack.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Remove the transceiver from the equipment bay.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Put the transceiver in an approved ESD container.</para>
+        </proceduralStep>
+      </mainProcedure>
+      <closeRqmts>
+        <reqCondGroup>
+          <reqCond>The removed unit has a tag with the aircraft, bay, and serial number.</reqCond>
+          <reqCond>All open connectors have caps.</reqCond>
+          <reqCond>The retaining frame is in the service position.</reqCond>
+          <reqCond>The access panel is closed if no more work is necessary.</reqCond>
+        </reqCondGroup>
+      </closeRqmts>
     </procedure>
   </content>
 </dmodule>

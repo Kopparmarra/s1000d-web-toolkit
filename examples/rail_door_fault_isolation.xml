@@ -7,25 +7,116 @@
       </dmIdent>
       <dmAddressItems>
         <issueDate year="2026" month="04" day="28"/>
-        <dmTitle><techName>Passenger door control unit</techName><infoName>Fault isolation procedure</infoName></dmTitle>
+        <dmTitle>
+          <techName>Passenger door control unit</techName>
+          <infoName>Fault isolation procedure</infoName>
+        </dmTitle>
       </dmAddressItems>
     </dmAddress>
-    <dmStatus issueType="new">
+    <dmStatus issueType="changed">
       <security securityClassification="01"/>
       <responsiblePartnerCompany enterpriseCode="RAILM"/>
       <originator enterpriseCode="RAILM"/>
-      <applic><displayText><simplePara>Applies to regional EMU door system, left side doorway 2.</simplePara></displayText></applic>
+      <applic>
+        <displayText>
+          <simplePara>Applicable to the regional EMU door system, left side doorway 2.</simplePara>
+        </displayText>
+      </applic>
     </dmStatus>
   </identAndStatusSection>
   <content>
     <procedure>
       <title>Isolate door control fault D52-184</title>
-      <warning><para>Make sure the train is secured against movement before work is done at an open doorway.</para></warning>
-      <caution><para>Do not force the door leaves manually when the drive clutch is engaged.</para></caution>
-      <preliminaryRqmts><reqCondGroup><reqCond>The train is stopped and secured.</reqCond><reqCond>The affected doorway is isolated from passenger use.</reqCond><reqCond>The maintenance laptop is connected to the vehicle diagnostic network.</reqCond></reqCondGroup></preliminaryRqmts>
-      <faultIsolation><fault faultCode="D52-184"><para>Door close command active but closed-and-locked indication is not received within the permitted time.</para></fault></faultIsolation>
-      <mainProcedure><proceduralStep><para>Read the active fault list from the door control unit.</para></proceduralStep><proceduralStep><para>Check that fault D52-184 is active for doorway 2 left side.</para></proceduralStep><proceduralStep><para>Inspect the lower door guide rail for debris or mechanical obstruction.</para></proceduralStep><proceduralStep><para>Operate the door in maintenance mode and monitor motor current during the closing movement.</para></proceduralStep><proceduralStep><para>If motor current is above the limit, clean the guide rail and repeat the function test.</para></proceduralStep><proceduralStep><para>If motor current is normal, check the closed-and-locked switch alignment.</para></proceduralStep><proceduralStep><para>Adjust the switch bracket until the diagnostic input changes state at full lock position.</para></proceduralStep></mainProcedure>
-      <closeRqmts><reqCondGroup><reqCond>The door opens and closes correctly for five consecutive cycles.</reqCond><reqCond>No active D52-184 fault remains in the door control unit.</reqCond><reqCond>The doorway isolation label is removed.</reqCond></reqCondGroup></closeRqmts>
+      <warning>
+        <para>Make sure that the train cannot move before you work at an open doorway.</para>
+      </warning>
+      <warning>
+        <para>Keep personnel clear of the door movement area during the function test.</para>
+      </warning>
+      <caution>
+        <para>Do not move the door leaves by hand when the drive clutch is engaged.</para>
+      </caution>
+      <preliminaryRqmts>
+        <reqCondGroup>
+          <reqCond>The train is stopped.</reqCond>
+          <reqCond>The train is secured.</reqCond>
+          <reqCond>The affected doorway is not in passenger use.</reqCond>
+          <reqCond>The doorway isolation label is installed.</reqCond>
+          <reqCond>The maintenance laptop is connected to the vehicle diagnostic network.</reqCond>
+          <reqCond>The door control unit is energized.</reqCond>
+        </reqCondGroup>
+      </preliminaryRqmts>
+      <faultIsolation>
+        <fault faultCode="D52-184">
+          <para>The door close command is active.</para>
+          <para>The closed-and-locked signal is not received in the permitted time.</para>
+        </fault>
+      </faultIsolation>
+      <mainProcedure>
+        <proceduralStep>
+          <para>Open the diagnostic application on the maintenance laptop.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Select vehicle system 52, Doors.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Select doorway 2, left side.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Read the active fault list from the door control unit.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Make sure that fault D52-184 is active.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Record the fault time and cycle count.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Examine the lower door guide rail for dirt.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Examine the lower door guide rail for damage.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>If dirt is found, clean the guide rail.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Operate the door in maintenance mode.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Monitor the motor current during the close movement.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>If the motor current is above the limit, examine the guide rail again.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>If the motor current is in the permitted range, examine the closed-and-locked switch.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Make sure that the switch actuator touches the switch roller.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Adjust the switch bracket until the diagnostic input changes at the locked position.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Tighten the switch bracket fasteners.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Operate the door for five open and close cycles.</para>
+        </proceduralStep>
+        <proceduralStep>
+          <para>Read the active fault list again.</para>
+        </proceduralStep>
+      </mainProcedure>
+      <closeRqmts>
+        <reqCondGroup>
+          <reqCond>The door opens and closes correctly for five cycles.</reqCond>
+          <reqCond>Fault D52-184 is not active in the door control unit.</reqCond>
+          <reqCond>The fault record is saved in the maintenance log.</reqCond>
+          <reqCond>The doorway isolation label is removed.</reqCond>
+          <reqCond>The doorway is released for passenger use.</reqCond>
+        </reqCondGroup>
+      </closeRqmts>
     </procedure>
   </content>
 </dmodule>
